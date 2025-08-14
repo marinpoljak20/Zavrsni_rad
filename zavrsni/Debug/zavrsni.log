@@ -1,0 +1,16 @@
+﻿  Main.c
+C:\Users\Marin\source\repos\zavrsni\Main.c(10,24): warning C4013: 'najcesca_vrijednost' undefined; assuming extern returning int
+C:\Users\Marin\source\repos\zavrsni\Main.c(11,18): warning C4013: 'omjer_phi_i_n' undefined; assuming extern returning int
+C:\Users\Marin\source\repos\zavrsni\Main.c(12,17): warning C4013: 'najveci_skok' undefined; assuming extern returning int
+C:\Users\Marin\source\repos\zavrsni\Main.c(13,27): warning C4013: 'najdulji_niz_bez_skoka' undefined; assuming extern returning int
+C:\Users\Marin\source\repos\zavrsni\Main.c(14,29): warning C4013: 'najdulji_konstantan_skok' undefined; assuming extern returning int
+C:\Users\Marin\source\repos\zavrsni\Main.c(15,25): warning C4013: 'najdulji_rastuci_niz' undefined; assuming extern returning int
+C:\Users\Marin\source\repos\zavrsni\Main.c(16,26): warning C4013: 'najdulji_padajuci_niz' undefined; assuming extern returning int
+  Najdulji_rastuci_niz.c
+C:\Users\Marin\source\repos\zavrsni\Najdulji_rastuci_niz.c(4,15): warning C4013: 'printf' undefined; assuming extern returning int
+C:\Users\Marin\source\repos\zavrsni\Najdulji_rastuci_niz.c(9,25): warning C4013: 'euler' undefined; assuming extern returning int
+  Najduljji_padajuci_niz.c
+C:\Users\Marin\source\repos\zavrsni\Najduljji_padajuci_niz.c(4,15): warning C4013: 'printf' undefined; assuming extern returning int
+C:\Users\Marin\source\repos\zavrsni\Najduljji_padajuci_niz.c(9,25): warning C4013: 'euler' undefined; assuming extern returning int
+  Generating Code...
+  zavrsni.vcxproj -> C:\Users\Marin\source\repos\zavrsni\Debug\zavrsni.exe
